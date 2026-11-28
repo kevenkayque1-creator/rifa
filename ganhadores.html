@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ganhadores | TôNaSorte</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="index.html"><img src="assets/images/Logo TôNaSorte.png" alt="TôNaSorte"></a>
+    <button class="menu-toggle" aria-label="Abrir menu">☰</button>
+    <nav class="nav"><a href="index.html">Início</a><a href="consultar.html">Consultar minhas cotas</a><a class="active" href="ganhadores.html">Ganhadores</a><a href="admin.html">Área administrativa</a></nav>
+  </header>
+  <main class="container">
+    <div class="section-title"><div><span>Histórico público</span><h2>Ganhadores</h2></div></div>
+    <div id="winners-grid" class="raffle-grid"></div>
+  </main>
+  <footer><strong>TôNaSorte</strong><span>Plataforma demonstrativa — dados armazenados apenas neste navegador.</span></footer>
+  <script src="script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', renderPublicWinners);
+  </script>
+</body>
+</html>

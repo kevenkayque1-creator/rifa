@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consultar cotas | TôNaSorte</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="consultar.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="index.html"><img src="assets/images/Logo TôNaSorte.png" alt="TôNaSorte"></a>
+    <button class="menu-toggle" aria-label="Abrir menu">☰</button>
+    <nav class="nav"><a href="index.html">Início</a><a class="active" href="consultar.html">Consultar minhas cotas</a><a href="ganhadores.html">Ganhadores</a><a href="admin.html">Área administrativa</a></nav>
+  </header>
+  <main class="container consultation">
+    <div class="section-title"><div><span>Participante</span><h2>Consultar minhas cotas</h2></div></div>
+    <form id="consult-form" class="consult-form">
+      <label>CPF<input id="consult-cpf" inputmode="numeric" placeholder="000.000.000-00" maxlength="14" required></label>
+      <button class="btn primary" type="submit">Consultar</button>
+    </form>
+    <div id="consult-result"></div>
+  </main>
+  <footer><strong>TôNaSorte</strong><span>LocalStorage não oferece consulta entre dispositivos nem proteção adequada para dados pessoais.</span></footer>
+  <div id="toast" class="toast"></div>
+  <script src="script.js"></script>
+  <script src="consultar.js"></script>
+</body>
+</html>

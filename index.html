@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TôNaSorte | Rifas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="index.html"><img src="assets/images/Logo TôNaSorte.png" alt="TôNaSorte"></a>
+    <button class="menu-toggle" aria-label="Abrir menu">☰</button>
+    <nav class="nav">
+      <a class="active" href="index.html">Início</a>
+      <a href="consultar.html">Consultar minhas cotas</a>
+      <a href="ganhadores.html">Ganhadores</a>
+      <a href="admin.html">Área administrativa</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <span class="eyebrow">Sorteios transparentes</span>
+        <h1>Participe e tente a sua sorte</h1>
+        <p>Escolha uma rifa, garanta suas cotas e acompanhe tudo em um só lugar.</p>
+      </div>
+    </section>
+    <section class="container">
+      <div class="section-title"><div><span>Disponíveis agora</span><h2>Rifas abertas</h2></div></div>
+      <div id="raffle-grid" class="raffle-grid"></div>
+    </section>
+  </main>
+  <footer><strong>TôNaSorte</strong><span>Plataforma demonstrativa — dados armazenados apenas neste navegador.</span></footer>
+  <div id="raffle-modal" class="modal" aria-hidden="true"></div>
+  <div id="toast" class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
